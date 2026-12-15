@@ -1,0 +1,21 @@
+{#- The same on every certificate: change the texts in quotes. -#}
+{%- set issuer = {"name": "Aldermoor Institute of Applied Technology"} -%}
+{%- set course = {
+  "title": "Foundations of Cloud Security Engineering",
+  "hours": 36,
+  "delivery": "Live online cohort",
+  "start_date": "2026-10-19",
+  "modules": ["Identity and access", "Network segmentation", "Secrets management", "Incident response"],
+  "distinction": distinction == "yes"
+} -%}
+{%- set signatories = [
+  {"name": "Dr. Selene Oyelaran", "title": "Lead Instructor"},
+  {"name": "Marcus Feldhaus", "title": "Director of Professional Programs"}
+] -%}
+{#- Different on every certificate: these come from the CSV columns. -#}
+{%- set recipient = {"name": name} -%}
+{%- set certificate = {
+  "id": certificate_id,
+  "completion_date": completed_on,
+  "verify_url": "https://verify.example.org/c/" ~ certificate_id
+} -%}
